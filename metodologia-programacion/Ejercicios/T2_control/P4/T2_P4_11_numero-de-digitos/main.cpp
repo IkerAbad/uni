@@ -15,18 +15,19 @@ using namespace std;
 
 int main()
 {
-    // ---- DECLARACIONES ----
-    // const tipo CTE = valor;
-    // tipo entradas...;
-    // tipo salida;
+    int num, i;
 
-    // ---- ENTRADA ----
-    // cout << "pregunta: ";   cin >> ...;
+    cout << "Introduce un número: ";
+    cin >> num;
 
-    // ---- PROCESO ----
+    i = 0;
+    do
+    {
+        num = num / 10;
+        i++;
+    } while (num != 0);
 
-    // ---- SALIDA ----
-    // cout << "resultado: " << salida << endl;
+    cout << "Número de dígitos: " << i;
 
     return 0;
 }
