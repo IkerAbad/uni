@@ -65,6 +65,7 @@ práctica (`T2_P4_08_primo` = tema 2, práctica 4, programa 8).
 - Un commit por ejercicio o práctica terminada
 - Los binarios no se versionan (ver `.gitignore`)
 - Código comentado en español
+- Sin líneas en blanco consecutivas ni líneas en blanco antes de una llave de cierre
 - Todo cambio va por rama y pull request, con merge a `main`
 
 ## Licencia
@@ -134,6 +135,7 @@ practical in front (`T2_P4_08_primo` = topic 2, practical 4, program 8).
 - One commit per finished exercise or practical
 - Binaries are not versioned (see `.gitignore`)
 - Code commented in Spanish
+- No consecutive blank lines, and no blank line before a closing brace
 - Every change goes through a branch and a pull request, merged into `main`
 
 ## License
