@@ -11,7 +11,6 @@
 #include <iostream>
 using namespace std;
 
-
 int main()
 {
     int v1,v2,v3;

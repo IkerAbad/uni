@@ -19,7 +19,6 @@ int main()
     
     cout << "Lista de números: " << endl;
 
-
     for (numero = 100 ; numero <= 999; numero++){
         centena = numero / 100;
         decena = (numero / 10) % 10;
@@ -28,7 +27,6 @@ int main()
             cout << numero << endl;
         }
     }
-
 
     return 0;
 }

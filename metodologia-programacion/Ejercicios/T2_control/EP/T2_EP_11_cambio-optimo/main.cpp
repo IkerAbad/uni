@@ -33,8 +33,6 @@ int main()
     moneda2 = (aux) / 2;
     moneda1 = aux % 2;
 
-
-
 //muestra los resultados
     cout << "Monedas de 50 céntimos: " << moneda50 << endl;
     cout << "Monedas de 20 céntimos: " << moneda20 << endl;

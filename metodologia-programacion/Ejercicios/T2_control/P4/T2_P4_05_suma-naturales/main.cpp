@@ -25,7 +25,6 @@ int main()
     sumando = 0;
     suma = 0;
 
-
     while (sumando < n)
     {
         sumando = sumando + 1;

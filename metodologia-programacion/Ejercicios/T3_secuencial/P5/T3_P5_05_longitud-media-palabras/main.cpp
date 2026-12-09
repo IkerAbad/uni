@@ -42,7 +42,6 @@ int main()
             cin >> c;
         }
 
-        
     }
     // media = media + (nCaracteres / nPalabras);
     cout << "Número de caracteres: " << nCaracteres;

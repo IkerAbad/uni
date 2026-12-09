@@ -35,8 +35,6 @@ int main()
         cout << "ERROR - No se ha introducido una letra";
     }
 
-
-
     //muestra los resultados
 
     return 0;

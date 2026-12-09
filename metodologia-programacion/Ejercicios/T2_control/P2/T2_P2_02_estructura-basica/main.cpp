@@ -495,7 +495,6 @@
     SALIDAS: <variables de salida>
     ERRORES: <Condiciones de error, a qué se deben y cómo evitarlas.>
 
-
 #include <nombre_de_fichero>            //directivas al preprocesador
 
 using namespace std;

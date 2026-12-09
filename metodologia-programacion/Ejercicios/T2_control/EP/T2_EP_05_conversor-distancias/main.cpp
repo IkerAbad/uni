@@ -18,8 +18,6 @@ int main()
     //variables de conversión
     const float pulgadas_por_pie = 12,pies_por_yarda = 3,cm_por_pulgada = 2.54,cm_por_metro = 100;
 
-
-
     cout << "Introduce medida en pies: ";
     cin >> pies;
 

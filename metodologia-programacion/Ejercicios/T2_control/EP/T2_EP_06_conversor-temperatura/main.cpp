@@ -17,7 +17,6 @@ int main()
     float fahrenheit;       //variables salida
     float cent_a_fahrenheit;//variable de conversión
 
-
     cout << "Introduce temperatura en grados centígrados: ";
     cin >> centigrados;
 
