@@ -15,18 +15,20 @@ using namespace std;
 
 int main()
 {
-    // ---- DECLARACIONES ----
-    // const tipo CTE = valor;
-    // tipo entradas...;
-    // tipo salida;
+    int centena, decena, unidad, numero;
+    
+    cout << "Lista de números: " << endl;
 
-    // ---- ENTRADA ----
-    // cout << "pregunta: ";   cin >> ...;
 
-    // ---- PROCESO ----
+    for (numero = 100 ; numero <= 999; numero++){
+        centena = numero / 100;
+        decena = (numero / 10) % 10;
+        unidad = numero % 10;
+        if (centena % 2 == 1 && decena % 2 == 1 && unidad % 2 == 1) {
+            cout << numero << endl;
+        }
+    }
 
-    // ---- SALIDA ----
-    // cout << "resultado: " << salida << endl;
 
     return 0;
 }

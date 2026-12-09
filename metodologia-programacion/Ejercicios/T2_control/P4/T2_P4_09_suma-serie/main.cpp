@@ -28,9 +28,7 @@ int main()
         suma = suma + i/pow(2,i);
     }
 
-
     cout << suma << endl;
-
 
     return 0;
 }
