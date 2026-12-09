@@ -10,23 +10,27 @@
         Es incorrecto si n < 1.
 */
 #include <iostream>
+#include <cmath>
 
 using namespace std;
 
 int main()
 {
-    // ---- DECLARACIONES ----
-    // const tipo CTE = valor;
-    // tipo entradas...;
-    // tipo salida;
+    int n;
+    float suma, i;
 
-    // ---- ENTRADA ----
-    // cout << "pregunta: ";   cin >> ...;
+    cout << "Introduce un número: ";
+    cin >> n;
 
-    // ---- PROCESO ----
+    suma = 0;
 
-    // ---- SALIDA ----
-    // cout << "resultado: " << salida << endl;
+    for (i = 1; i <= n; i++){
+        suma = suma + i/pow(2,i);
+    }
+
+
+    cout << suma << endl;
+
 
     return 0;
 }
